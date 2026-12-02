@@ -1,4 +1,4 @@
-{"_":"dollfinder-overlay","v":1,"model":"qwen3.6-35b-a3b","prompt":"2026-08-06e","built":"2026-12-01T20:02:02.872Z","count":35437}
+{"_":"dollfinder-overlay","v":1,"model":"qwen3.6-35b-a3b","prompt":"2026-08-06e","built":"2026-12-02T20:01:26.708Z","count":35464}
 {"id":297786,"h":"013ce9e01b555f21","p":1,"t":"body-parts"}
 {"id":395233,"h":"357ded065d851b61","p":1,"t":"clothing"}
 {"id":425723,"h":"1e508e612b9d2877","p":1,"t":"clothing"}
@@ -21502,6 +21502,7 @@
 {"id":6985538,"h":"5e6a873f1bc5ae20","p":1,"t":"clothing"}
 {"id":6985553,"h":"39df77027b392089","p":1,"t":"clothing"}
 {"id":6985561,"h":"65385d792d48118b","p":1,"t":"accessory"}
+{"id":6985564,"h":"51cc004792f91faa","p":1,"t":"clothing"}
 {"id":6985579,"h":"06a4c4d5df83ec7e","p":1,"t":"clothing"}
 {"id":6985610,"h":"58d7d81334c66a56","p":1,"t":"clothing"}
 {"id":6985743,"h":"7d383b5b3af0e63a","p":1,"t":"body-parts"}
@@ -21932,6 +21933,7 @@
 {"id":7087945,"h":"4dcf92b3b42336d4","p":1,"t":"eye"}
 {"id":7088264,"h":"482833ff730d6581","p":1,"t":"clothing"}
 {"id":7088516,"h":"40e856c7454179e8","p":1,"t":"furniture"}
+{"id":7089579,"h":"eb517b520cae9776","p":1,"t":"clothing"}
 {"id":7089641,"h":"0390834c746abc0f","p":1,"t":"clothing"}
 {"id":7089690,"h":"2c58d6ae63195054","p":0,"r":"art-doll"}
 {"id":7089802,"h":"02bb3c3923db95cb","p":1,"t":"clothing"}
@@ -23060,6 +23062,7 @@
 {"id":7303135,"h":"39b4898767e64a9b","p":1,"t":"clothing"}
 {"id":7303142,"h":"ac1985f7af69127f","p":1,"t":"clothing"}
 {"id":7303359,"h":"6e78927df1733550","p":1,"t":"furniture"}
+{"id":7303502,"h":"a929ecad8b967c4c","p":1,"t":"accessory"}
 {"id":7303571,"h":"6e960ef8e0631f4c","p":1,"t":"body-parts"}
 {"id":7303582,"h":"194c1393baa51791","p":1,"t":"accessory"}
 {"id":7303887,"h":"8a2525d0d31c9ba9","p":1,"t":"clothing"}
@@ -23613,6 +23616,7 @@
 {"id":7416553,"h":"d9310aa6fde2b7e9","p":1,"t":"shoes"}
 {"id":7416592,"h":"7964811272a30be9","p":1,"t":"accessory"}
 {"id":7416618,"h":"e4d848d520df7cd2","p":1,"t":"clothing"}
+{"id":7416649,"h":"8cedbb5bfb41a666","p":1,"t":"clothing"}
 {"id":7416671,"h":"0fc65036aac04d22","p":1,"t":"accessory"}
 {"id":7416741,"h":"0fc89f5de9ea146c","p":1,"t":"clothing"}
 {"id":7416776,"h":"123b16c9d4c3c79c","p":1,"t":"clothing"}
@@ -35074,6 +35078,18 @@
 {"id":9182414,"h":"0bdf69bfc8f4857f","p":1,"t":"clothing"}
 {"id":9182694,"h":"a8b28a67796bc206","p":1,"t":"clothing"}
 {"id":9183407,"h":"8889e6ba15b1539b","p":1,"t":"body-parts"}
+{"id":9183508,"h":"4aca963d6a6155d4","p":1,"t":"eye"}
+{"id":9183681,"h":"fdd9752258420f03","p":1,"t":"accessory"}
+{"id":9183682,"h":"f955c46eb21e9d0e","p":1,"t":"accessory"}
+{"id":9183683,"h":"7c99c39d0a743a47","p":1,"t":"accessory"}
+{"id":9183688,"h":"502810707f6f0b7e","p":1,"t":"accessory"}
+{"id":9183692,"h":"cf4cd91df560bf71","p":1,"t":"accessory"}
+{"id":9183694,"h":"7dbdd0a482ffb9be","p":1,"t":"accessory"}
+{"id":9183696,"h":"78290ffc5e158140","p":1,"t":"accessory"}
+{"id":9183698,"h":"0b65c90ae8653f46","p":1,"t":"accessory"}
+{"id":9183700,"h":"45859b8d561070c5","p":1,"t":"accessory"}
+{"id":9183702,"h":"f36ec6b014bfb699","p":1,"t":"accessory"}
+{"id":9183704,"h":"353865169062ff11","p":1,"t":"accessory"}
 {"id":9184064,"h":"319a9649cd2d738d","p":1,"t":"wig"}
 {"id":9184083,"h":"e6e32c2a3b6bfbfa","p":1,"t":"accessory"}
 {"id":9184089,"h":"f0de45defc2b0e17","p":1,"t":"accessory"}
@@ -35367,6 +35383,7 @@
 {"id":9245062,"h":"cf61ce33bf0c6119","p":1,"t":"clothing"}
 {"id":9245110,"h":"7c6cc4a6b818b89d","p":0,"r":"art-doll"}
 {"id":9245115,"h":"ebe83e13a2df9147","p":1,"t":"body-parts"}
+{"id":9245189,"h":"e9fe473c4c75bae7","p":1,"t":"body-parts"}
 {"id":9245569,"h":"8da2b03d442f9458","p":1,"t":"furniture"}
 {"id":9247230,"h":"0d1a3dd8ca9f2b5a","p":1,"t":"clothing"}
 {"id":9247261,"h":"db9ced08dcfe0cf5","p":1,"t":"clothing"}
@@ -35407,6 +35424,7 @@
 {"id":9260295,"h":"62bda575de544b6d","p":1,"t":"clothing"}
 {"id":9260355,"h":"28c7e76ab62f14e2","p":1,"t":"accessory"}
 {"id":9261284,"h":"542d00be3a65e340","p":1,"t":"clothing"}
+{"id":9261762,"h":"9682a420172e6060","p":1,"t":"eye"}
 {"id":9261786,"h":"123e985003deecd4","p":1,"t":"body-parts"}
 {"id":9261879,"h":"a250f420289c7973","p":1,"t":"accessory"}
 {"id":9261945,"h":"7cfbbf116bb61280","p":1,"t":"clothing"}
@@ -35436,3 +35454,12 @@
 {"id":9272938,"h":"a13e5f7a127c043a","p":1,"t":"clothing"}
 {"id":9273138,"h":"e2de7befeb9a8fe0","p":1,"t":"wig"}
 {"id":9273876,"h":"aee71ae619329dd0","p":0,"r":"art-doll"}
+{"id":9275877,"h":"00578fd98366e923","p":1,"t":"accessory"}
+{"id":9276439,"h":"9ede1f6bad007d88","p":1,"t":"wig"}
+{"id":9276526,"h":"02dd2d7a50830179","p":1,"t":"wig"}
+{"id":9277335,"h":"86b7521f19a912ed","p":1,"t":"wig"}
+{"id":9277831,"h":"eabab95c63c18ecd","p":1,"t":"clothing"}
+{"id":9278000,"h":"f76a57576e45abed","p":1,"t":"wig"}
+{"id":9278137,"h":"f2a756e8850a411c","p":1,"t":"clothing"}
+{"id":9278471,"h":"96fc84d512f022a4","p":1,"t":"body-parts"}
+{"id":9280340,"h":"f5c0dac132f60879","p":1,"t":"accessory"}
